@@ -5,3 +5,4 @@
 - 2025-07-08: add pinata upload helper
 - 2025-07-09: update contract compiler
 - 2025-07-13: improve error handling in deploy script
+- 2025-07-17: add frontend skeleton
