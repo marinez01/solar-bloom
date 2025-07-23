@@ -9,3 +9,4 @@
 - 2025-07-17: add tests for the allowlist
 - 2025-07-20: document deployment steps
 - 2025-07-21: configure hardhat network
+- 2025-07-23: add .env.example
