@@ -10,3 +10,4 @@
 - 2025-07-20: document deployment steps
 - 2025-07-21: configure hardhat network
 - 2025-07-23: add .env.example
+- 2025-07-28: tweak gas limits in config
