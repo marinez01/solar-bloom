@@ -14,3 +14,4 @@
 - 2025-07-28: update license headers
 - 2025-07-28: fix nonce handling in mint
 - 2025-07-29: reduce contract size
+- 2025-07-29: improve error handling in deploy script
