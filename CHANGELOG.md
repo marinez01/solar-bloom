@@ -13,3 +13,4 @@
 - 2025-07-28: tweak gas limits in config
 - 2025-07-28: update license headers
 - 2025-07-28: fix nonce handling in mint
+- 2025-07-29: reduce contract size
