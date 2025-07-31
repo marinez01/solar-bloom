@@ -18,3 +18,4 @@
 - 2025-07-29: clean up unused imports
 - 2025-07-31: document deployment steps
 - 2025-07-31: add security notes
+- 2025-07-31: add frontend skeleton
