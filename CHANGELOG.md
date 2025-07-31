@@ -17,3 +17,4 @@
 - 2025-07-29: improve error handling in deploy script
 - 2025-07-29: clean up unused imports
 - 2025-07-31: document deployment steps
+- 2025-07-31: add security notes
