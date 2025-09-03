@@ -21,3 +21,4 @@
 - 2025-07-31: add frontend skeleton
 - 2025-08-11: add events for tracking
 - 2025-08-13: add events for tracking
+- 2025-09-03: improve error handling in deploy script
