@@ -22,3 +22,4 @@
 - 2025-08-11: add events for tracking
 - 2025-08-13: add events for tracking
 - 2025-09-03: improve error handling in deploy script
+- 2025-09-04: configure hardhat network
