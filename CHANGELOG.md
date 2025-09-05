@@ -24,3 +24,4 @@
 - 2025-09-03: improve error handling in deploy script
 - 2025-09-04: configure hardhat network
 - 2025-09-04: reduce contract size
+- 2025-09-05: add security notes
