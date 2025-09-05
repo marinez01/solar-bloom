@@ -25,3 +25,4 @@
 - 2025-09-04: configure hardhat network
 - 2025-09-04: reduce contract size
 - 2025-09-05: add security notes
+- 2025-09-05: style landing page
