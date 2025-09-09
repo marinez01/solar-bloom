@@ -27,3 +27,4 @@
 - 2025-09-05: add security notes
 - 2025-09-05: style landing page
 - 2025-09-08: add tests for the allowlist
+- 2025-09-09: optimize tokenURI loop
