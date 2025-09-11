@@ -29,3 +29,4 @@
 - 2025-09-08: add tests for the allowlist
 - 2025-09-09: optimize tokenURI loop
 - 2025-09-10: add metadata generation script
+- 2025-09-11: document deployment steps
