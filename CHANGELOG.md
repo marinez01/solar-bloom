@@ -32,3 +32,4 @@
 - 2025-09-11: document deployment steps
 - 2025-09-11: configure hardhat network
 - 2025-09-22: fix mint logic edge case
+- 2025-09-24: fix royalty calculation
