@@ -34,3 +34,4 @@
 - 2025-09-22: fix mint logic edge case
 - 2025-09-24: fix royalty calculation
 - 2025-09-24: update README with setup instructions
+- 2025-09-24: optimize tokenURI loop
