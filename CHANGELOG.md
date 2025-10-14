@@ -35,3 +35,4 @@
 - 2025-09-24: fix royalty calculation
 - 2025-09-24: update README with setup instructions
 - 2025-09-24: optimize tokenURI loop
+- 2025-10-14: wire up wallet connect
