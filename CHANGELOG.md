@@ -39,3 +39,4 @@
 - 2025-10-14: add collection config
 - 2025-10-15: add batch mint support
 - 2025-10-15: fix mint logic edge case
+- 2025-10-15: fix mint logic edge case
