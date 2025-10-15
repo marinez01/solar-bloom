@@ -37,3 +37,4 @@
 - 2025-09-24: optimize tokenURI loop
 - 2025-10-14: wire up wallet connect
 - 2025-10-14: add collection config
+- 2025-10-15: add batch mint support
