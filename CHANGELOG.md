@@ -43,3 +43,4 @@
 - 2025-10-19: tweak gas limits in config
 - 2025-10-19: configure hardhat network
 - 2025-10-22: add CI workflow
+- 2025-10-22: update contract compiler
