@@ -45,3 +45,4 @@
 - 2025-10-22: add CI workflow
 - 2025-10-22: update contract compiler
 - 2025-10-23: add pinata upload helper
+- 2025-10-23: document deployment steps
