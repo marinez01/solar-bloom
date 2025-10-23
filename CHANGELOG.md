@@ -44,3 +44,4 @@
 - 2025-10-19: configure hardhat network
 - 2025-10-22: add CI workflow
 - 2025-10-22: update contract compiler
+- 2025-10-23: add pinata upload helper
