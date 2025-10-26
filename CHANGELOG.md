@@ -47,3 +47,4 @@
 - 2025-10-23: add pinata upload helper
 - 2025-10-23: document deployment steps
 - 2025-10-26: add tests for the allowlist
+- 2025-10-26: document deployment steps
