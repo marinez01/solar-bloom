@@ -49,3 +49,4 @@
 - 2025-10-26: add tests for the allowlist
 - 2025-10-26: document deployment steps
 - 2025-10-27: add metadata generation script
+- 2025-10-29: add tests for the allowlist
