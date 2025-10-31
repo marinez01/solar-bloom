@@ -53,3 +53,4 @@
 - 2025-10-29: add .env.example
 - 2025-10-31: add pinata upload helper
 - 2025-10-31: add initial project scaffold
+- 2025-10-31: add CI workflow
