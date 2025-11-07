@@ -55,3 +55,4 @@
 - 2025-10-31: add initial project scaffold
 - 2025-10-31: add CI workflow
 - 2025-11-07: add tests for the allowlist
+- 2025-11-07: add collection config
