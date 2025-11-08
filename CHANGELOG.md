@@ -56,3 +56,4 @@
 - 2025-10-31: add CI workflow
 - 2025-11-07: add tests for the allowlist
 - 2025-11-07: add collection config
+- 2025-11-08: fix nonce handling in mint
