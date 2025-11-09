@@ -57,3 +57,4 @@
 - 2025-11-07: add tests for the allowlist
 - 2025-11-07: add collection config
 - 2025-11-08: fix nonce handling in mint
+- 2025-11-09: update license headers
