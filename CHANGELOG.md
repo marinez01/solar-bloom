@@ -59,3 +59,4 @@
 - 2025-11-08: fix nonce handling in mint
 - 2025-11-09: update license headers
 - 2025-11-09: optimize tokenURI loop
+- 2025-11-26: add metadata generation script
